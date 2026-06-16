@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+venv/
+env/
+*.egg-info/
+
+# Generated files
+rendered_videos/
+generated_images/
+audio_output/
+temp/
+music_cache/
+
+# Database
+database.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if you have frontend)
+node_modules/
+dist/
+.env.local
