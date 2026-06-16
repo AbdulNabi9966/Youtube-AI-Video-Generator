@@ -1,0 +1,36 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+venv/
+env/
+*.egg-info/
+*.egg
+
+# Generated files
+rendered_videos/
+generated_images/
+audio_output/
+temp/
+music_cache/
+
+# Database
+database.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend
+node_modules/
+dist/
+.env.local
+
+# Large packages (don't need these)
+*.mp4
+*.mp3
